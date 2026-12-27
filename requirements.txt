@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+pymupdf
+scikit-learn
+sentence-transformers
+pandas
+numpy
+plotly
+pytest
+httpx

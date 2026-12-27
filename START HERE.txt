@@ -1,0 +1,8 @@
+1. Right-click the zip > Extract All. Use a short folder such as C:\SmartCareer.
+2. Double-click SmartCareerAssistant.exe
+3. If Windows shows "Windows protected your PC", click More info > Run anyway
+   (the file is not code-signed).
+4. The first start needs internet and takes several minutes. Later starts are faster.
+5. Your browser opens the app. Close the black window to stop it.
+
+Keep the .exe inside this folder: it needs the other files.

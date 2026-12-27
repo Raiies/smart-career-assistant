@@ -1,0 +1,13 @@
+title,company,description,skills,min_years,education_level
+Junior Data Analyst,Nile Insights,"Analyse business data, build reports and dashboards, and present findings.","SQL, Excel, Power BI, Statistics, Communication",0,2
+Data Scientist,Delta Analytics,Build predictive models and explain results to stakeholders.,"Python, Pandas, NumPy, Scikit-learn, Machine Learning, Statistics, SQL",2,2
+Machine Learning Engineer,Cairo AI Labs,"Train, evaluate and deploy machine learning models as services.","Python, Machine Learning, PyTorch, Docker, REST APIs, Git",2,2
+NLP Engineer,Lisan Tech,Develop language understanding features using embeddings and text classification.,"Python, NLP, Deep Learning, PyTorch, Git",1,2
+Computer Vision Engineer,Vision Works,Create detection and tracking systems for video streams.,"Python, Computer Vision, Deep Learning, PyTorch, C++",1,2
+Reinforcement Learning Research Intern,Cairo AI Labs,Design simulation experiments and train agents for control problems.,"Python, Reinforcement Learning, PyTorch, Git",0,2
+Backend Developer,Cloudline,Design APIs and databases for web applications.,"Python, FastAPI, REST APIs, SQL, Docker, Git, Testing",1,2
+Frontend Developer,Pixel House,Build responsive and accessible user interfaces.,"JavaScript, TypeScript, React, HTML, CSS, Git",1,2
+Full Stack Developer,Cloudline,Develop web features from database to browser.,"JavaScript, Node.js, React, SQL, REST APIs, Git",2,2
+Flutter Developer,Appify,Build cross-platform mobile apps with cloud services.,"Flutter, Dart, Firebase, REST APIs, Git",1,2
+QA Engineer,Softgate,Write automated tests and report defects.,"Testing, Python, SQL, Git, Communication",0,2
+DevOps Engineer,Softgate,Maintain deployment pipelines and cloud infrastructure.,"Linux, Docker, AWS, Git, Python",2,2
